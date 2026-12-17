@@ -1,0 +1,31 @@
+---
+title: "Mellow USDe+ Overview"
+sidebarTitle: "Overview"
+description: "How Mellow USDe+ works: a Core Vault for USD stablecoins that accepts USDe, USDC and USDT on Ethereum and issues mUSDep, with deployments on eight more chains."
+---
+
+Mellow USDe+ is a Core Vault for USD stablecoins. Depositors receive mUSDep, the vault's share token, which represents their portion of the vault. Mellow is appointed to provide curation services for the vault.
+
+## Deposits and withdrawals
+
+Ethereum is the entry vault. It accepts deposits in USDe, USDC and USDT. Deposits are synchronous: mUSDep is minted in the same transaction as the deposit.
+
+Withdrawals are paid in USDe and take two steps. The depositor requests a withdrawal, then claims USDe once the request is processed.
+
+## Chains
+
+The vault is also deployed on Base, Monad, Plasma, Avalanche, Arc, Robinhood Chain, Ink and X Layer. These deployments have no deposit or redeem queues. All deposits and withdrawals go through the Ethereum vault.
+
+## Security
+
+Core Vaults have been audited by Sherlock and Nethermind, with further module and upgrade audits by Nethermind and MixBytes. The reports are listed on the [Security](/security) page. A live [bug bounty on Sherlock](https://audits.sherlock.xyz/bug-bounties/125) offers up to 100,000 USDC for valid findings.
+
+Vault roles and contract addresses on all nine chains are listed on the [Deployments](/usde-plus-vault/deployments) page.
+
+## For integrators
+
+For contract-level integration, see the [Core Vaults integration guide](/core-vaults-integration-guide).
+
+## Risks
+
+DeFi strategies carry smart contract, market and liquidity risk, and returns are not guaranteed.

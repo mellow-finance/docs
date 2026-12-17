@@ -178,6 +178,11 @@
         "pages": ["usdg-vault/overview", "usdg-vault/deployments"]
       },
       {
+        "group": "Mellow USDe+",
+        "icon": "dollar-sign",
+        "pages": ["usde-plus-vault/overview", "usde-plus-vault/deployments"]
+      },
+      {
         "group": "Integrations",
         "icon": "plug",
         "pages": [
